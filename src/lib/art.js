@@ -58,3 +58,22 @@ export function searchFrom(artSearcher) {
   artSearcher?.appendChild(formElement);
   artSearcher?.appendChild(resultElement);
 }
+
+/**
+ * @param {HTMLElement} container
+ * @param {string} id
+ */
+
+export async function showArtwork(container, id) {
+
+  const res = await fetch(`https://api.artic.edu/api/v1/artworks/${id}`);
+  const json = await res.json();
+
+  // Shows title, artist name and image
+  container.innerHTML = `
+  <h2>${json.data.title}</h2>
+  <p>Listamaður: ${json.data.artist_title}</p>
+  ${json.data.image_id ? `<img src="https://www.artic.edu/iiif/2/${json.data.image_id}/full/843,/0/default.jpg" />` : ""}
+  <button onclick="window.location.href='/'">Til baka</button>
+  `;
+}

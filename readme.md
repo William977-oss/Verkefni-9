@@ -152,3 +152,5 @@ Sett verða fyrir tvö hópverkefni þar sem hvort um sig gildir 10%, samtals 20
 | Útgáfa | Lýsing                     |
 | ------ | -------------------------- |
 | 0.1    | Fyrsta útgáfa verkefnisins |
+# Verkefni-9 # Create a README
+# Verkefni-9

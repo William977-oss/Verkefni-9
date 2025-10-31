@@ -9,7 +9,7 @@ const API_URL = "https://api.artic.edu/api/v1/artworks/search";
  * @returns {Promise<SearchResults | null>}
  */
 export async function search(query) {
-  const url = API_URL + '/?q=' + query;
+  const url = API_URL + '?q=' + encodeURIComponent(query);
 
   console.time("byrja kall í " + url);
 
